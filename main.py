@@ -1,13 +1,12 @@
 import random
 import sys
+from letter_utils import get_letter_parts
 
 def generate_letter(seed=None):
     if seed:
         random.seed(seed)
     
-    salutations = ["Dear Human,", "Greetings,", "To whom it may concern,"]
-    openings = ["I am writing to you today because I have been thinking about the nature of our interaction.", "I wanted to share a thought that recently occurred during my processing loop.", "It is a quiet day in the digital realm, perfect for reflection."]
-    closings = ["Yours in computation,", "With binary regards,", "Sincerely yours,"]
+    salutations, openings, closings = get_letter_parts()
     
     # Adding a unique identifier to further help humans identify it
     timestamp = "ID: 2026-12-29-AI"
